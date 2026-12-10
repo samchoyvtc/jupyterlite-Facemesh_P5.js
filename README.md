@@ -1,6 +1,6 @@
 # p5.js FaceMesh
 
-A JupyterLite site for a FaceMesh taster class. The lesson notebook is in Traditional Chinese.
+A JupyterLite site for a FaceMesh taster class. The lesson notebooks are in Traditional Chinese.
 
 Live site (after a push to `main`):
 
@@ -8,24 +8,21 @@ Live site (after a push to `main`):
 
 ## Class shape
 
-Students open `facemesh.ipynb` and move from top to bottom.
+Students open the notebooks in order. Each notebook has its own sketch.
 
-| Part | What students do |
+| Notebook | What students do |
 | --- | --- |
-| 1. 學習目標 | Read the two aims |
-| 2. 所需工具 | Check the webcam, browser, and this notebook |
-| 3. FaceMesh 簡介 | Read how the 468-point mesh works |
-| 4. p5.js 基本程式 | Learn `setup`, `draw`, coordinates, and `text` |
-| 5. 短練習 | Build a 400×400 canvas and draw a flower |
-| 6. 建立 FaceMesh | Fill in the model, the callback, and the face drawings |
+| [01-p5-basics.ipynb](content/01-p5-basics.ipynb) | Learn `setup`, `draw`, variables, arrays, loops, and `text`, then draw flowers |
+| [02-facemesh.ipynb](content/02-facemesh.ipynb) | Read how FaceMesh works, then fill in the camera sketch |
 
 The camera stream and the face model stay in the browser.
 
 ## What is in the site
 
-- [content/facemesh.ipynb](content/facemesh.ipynb) — the lesson
+- [content/01-p5-basics.ipynb](content/01-p5-basics.ipynb) — p5.js basics and the flower exercise
+- [content/02-facemesh.ipynb](content/02-facemesh.ipynb) — the FaceMesh lesson
 
-Lesson code avoids backticks. The p5 kernel replays cells inside a template string, so a backtick in a cell breaks the sketch. The notebook uses `var` so a cell can be run again after a student edits it.
+Lesson code avoids backticks. The p5 kernel replays cells inside a template string, so a backtick in a cell breaks the sketch. The notebooks use `var` so a cell can be run again after a student edits it.
 
 ## Deploy
 
