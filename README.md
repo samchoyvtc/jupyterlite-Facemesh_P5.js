@@ -14,6 +14,7 @@ Students open the notebooks in order. Each notebook has its own sketch.
 | --- | --- |
 | [01-p5-basics.ipynb](content/01-p5-basics.ipynb) | Learn `setup`, `draw`, variables, arrays, loops, and `text`, then draw flowers |
 | [02-facemesh.ipynb](content/02-facemesh.ipynb) | Read how FaceMesh works, then fill in the camera sketch |
+| [03-facemesh-complete.ipynb](content/03-facemesh-complete.ipynb) | Run the finished camera sketch, with no lesson text |
 
 The camera stream and the face model stay in the browser.
 
@@ -21,6 +22,7 @@ The camera stream and the face model stay in the browser.
 
 - [content/01-p5-basics.ipynb](content/01-p5-basics.ipynb) — p5.js basics and the flower exercise
 - [content/02-facemesh.ipynb](content/02-facemesh.ipynb) — the FaceMesh lesson
+- [content/03-facemesh-complete.ipynb](content/03-facemesh-complete.ipynb) — the finished FaceMesh sketch, for students to run and compare
 
 Lesson code avoids backticks. The p5 kernel replays cells inside a template string, so a backtick in a cell breaks the sketch. The notebooks use `var` so a cell can be run again after a student edits it.
 
